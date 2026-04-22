@@ -2,70 +2,33 @@
 <html>
 <head>
     <title>ETL Pipeline Project</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f6f8;
-        }
-        header {
-            background-color: #2c7be5;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        nav {
-            background-color: #1a5fd0;
-            padding: 10px;
-            text-align: center;
-        }
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            padding: 20px;
-        }
-        h2 {
-            color: #2c3e50;
-        }
-        .card {
-            background: white;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-    </style>
 </head>
 
-<body>
+<body style="margin:0; font-family: Arial, sans-serif; background:#f4f6f8;">
 
-<header>
+<!-- Header -->
+<div style="background:#2c7be5; color:white; padding:25px; text-align:center;">
     <h1>ETL Pipeline Project</h1>
     <p>Healthcare Data Integration using FHIR APIs</p>
-</header>
+</div>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="etl.html">ETL</a>
-    <a href="insights.html">Insights</a>
-    <a href="team.html">Team</a>
-</nav>
+<!-- Navbar -->
+<div style="background:#1a5fd0; padding:12px; text-align:center;">
+    <a href="index.html" style="color:white; margin:15px;">Home</a>
+    <a href="etl.html" style="color:white; margin:15px;">ETL</a>
+    <a href="insights.html" style="color:white; margin:15px;">Insights</a>
+    <a href="team.html" style="color:white; margin:15px;">Team</a>
+</div>
 
-<div class="container">
+<!-- Content -->
+<div style="width:85%; margin:30px auto;">
 
-    <div class="card">
+    <div style="background:white; padding:20px; border-radius:8px; margin-bottom:20px;">
         <h2>Overview</h2>
-        <p>This project demonstrates extracting, transforming, and loading healthcare data using FHIR APIs.</p>
+        <p>This project demonstrates an ETL (Extract, Transform, Load) pipeline using healthcare FHIR APIs.</p>
     </div>
 
-    <div class="card">
+    <div style="background:white; padding:20px; border-radius:8px;">
         <h2>Technologies Used</h2>
         <ul>
             <li>Python</li>
@@ -75,6 +38,11 @@
         </ul>
     </div>
 
+</div>
+
+<!-- Footer -->
+<div style="text-align:center; padding:15px; background:#eaeef3;">
+    <p>Healthcare ETL Project</p>
 </div>
 
 </body>
